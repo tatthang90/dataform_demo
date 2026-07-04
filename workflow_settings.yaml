@@ -1,0 +1,4 @@
+defaultProject: ai-studio-applet-webapp-24dfc
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.52
